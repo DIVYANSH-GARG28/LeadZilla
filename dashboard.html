@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fffdf6" />
+  <title>Dashboard — Leadzilla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="account-page" data-account-page="dashboard">
+  <div class="custom-cursor" aria-hidden="true"><span class="cursor-ring"></span><span class="cursor-core"></span><span class="cursor-spark">✦</span></div>
+  <header class="account-header">
+    <a class="brand" href="index.html" aria-label="Leadzilla home">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/images/abc-mascot-head.png" alt="" /></span>
+      <span>LEAD<span>ZILLA</span></span>
+    </a>
+    <button class="button outline" type="button" id="logoutButton">Sign out</button>
+  </header>
+
+  <main class="dashboard-shell">
+    <div class="dashboard-heading">
+      <div>
+        <span class="account-kicker">Your workspace</span>
+        <h1>Welcome in.</h1>
+        <p id="signedInAs">You’re signed in.</p>
+      </div>
+      <a class="button" href="index.html#services">Explore tools <span aria-hidden="true">→</span></a>
+    </div>
+    <p id="dashboardMessage" class="account-message" role="status" aria-live="polite"></p>
+
+    <section class="dashboard-grid" aria-label="Pipeline overview">
+      <article class="dashboard-tile"><span>Verified prospects</span><strong>128</strong></article>
+      <article class="dashboard-tile"><span>Workflows running</span><strong>3</strong></article>
+      <article class="dashboard-tile"><span>Average fit score</span><strong>92%</strong></article>
+    </section>
+
+    <section class="dashboard-welcome">
+      <h2>Your prospecting workspace is ready</h2>
+      <p>Your account is protected by Firebase Authentication. The pipeline figures above are sample data until a live lead data service is connected.</p>
+    </section>
+  </main>
+  <footer class="account-footer">© 2026 Leadzilla · Smarter prospecting starts here.</footer>
+  <script type="module" src="assets/js/account.js"></script>
+  <script src="assets/js/scripts.js" defer></script>
+</body>
+</html>

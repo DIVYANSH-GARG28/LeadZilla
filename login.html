@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fffdf6" />
+  <title>Sign in — Leadzilla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<scripts>
+</scripts>
+<body class="account-page" data-account-page="login">
+  <header class="account-header">
+    <a class="brand" href="index.html" aria-label="Leadzilla home">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/images/abc-mascot-head.png" alt="" /></span>
+      <span>LEAD<span>ZILLA</span></span>
+    </a>
+    <a class="account-back" href="index.html">Back to home</a>
+  </header>
+
+  <main class="account-main">
+    <section class="account-card" aria-labelledby="login-title">
+      <span class="account-kicker">Welcome back</span>
+      <h1 id="login-title">Sign in to Leadzilla</h1>
+      <p class="account-lede">Pick up where your prospecting workflow left off.</p>
+
+      <form id="loginForm" class="account-form">
+        <label class="account-field" for="email">
+          Email address
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required />
+        </label>
+        <label class="account-field" for="password">
+          Password
+          <span class="password-wrap">
+            <input id="password" name="password" type="password" autocomplete="current-password" minlength="8" placeholder="At least 8 characters" required />
+            <button type="button" class="password-toggle" id="passwordToggle" aria-label="Show password" aria-pressed="false">Show</button>
+          </span>
+        </label>
+        <div class="account-options">
+          <span class="remember-option">Secure sign-in with Firebase</span>
+          <a class="account-back" href="#reset-password" id="resetPassword">Forgot password?</a>
+        </div>
+        <p id="loginMessage" class="account-message" role="status" aria-live="polite"></p>
+        <button class="button account-submit" type="submit">Continue to dashboard <span aria-hidden="true">→</span></button>
+      </form>
+      <div class="account-divider"><span>or</span></div>
+      <button class="account-google" type="button" id="googleSignInButton">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.74 7.18l7.66 5.94c4.48-4.14 7.12-10.24 7.12-17.59Z"/><path fill="#FBBC05" d="M10.53 28.59a14.4 14.4 0 0 1 0-9.18l-7.98-6.19a23.9 23.9 0 0 0 0 21.56l7.98-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.94-2.14 15.92-5.86l-7.66-5.94c-2.13 1.44-4.86 2.3-8.26 2.3-6.26 0-11.57-4.22-13.46-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/></svg>
+        Continue with Google
+      </button>
+      <p class="account-switch">New to Leadzilla? <a href="signup.html">Create an account</a></p>
+    </section>
+
+    <aside class="account-aside">
+      <div>
+        <h2>Turn your next lead list into momentum.</h2>
+        <p>Keep searches, enrichment, and outreach moving from one clear workspace.</p>
+      </div>
+      <img class="login-mascot" src="assets/images/signup-mascot.png" alt="Leadzilla mascot holding a glowing lead finder" />
+    </aside>
+  </main>
+
+  <footer class="account-footer">© 2026 Leadzilla · Smarter prospecting starts here.</footer>
+  <script type="module" src="assets/js/account.js"></script>
+  <script src="assets/js/scripts.js" defer></script>
+</body>
+</html>

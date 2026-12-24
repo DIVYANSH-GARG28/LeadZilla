@@ -1,0 +1,9 @@
+{
+  "name": "leadzilla-auth-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Leadzilla static site with Firebase Authentication",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
